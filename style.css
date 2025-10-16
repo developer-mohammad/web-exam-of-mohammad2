@@ -5,6 +5,7 @@
     box-sizing: border-box;
 }
 html, body{
+    background-color: #fcf8ec;
     overflow-x: hidden;
 }
 
@@ -29,6 +30,13 @@ html, body{
 .secondary-container{
     max-width: 1324px;
     margin: auto;
+}
+
+.comon-p{
+    font-size: 18px;
+    font-family: var(--font-libre);
+    font-weight: 400;
+    color: rgb(255, 65, 33);
 }
 
 .mt10{
@@ -411,6 +419,7 @@ html, body{
 
 .food-left-section img{
     display: block;
+    max-width: 100%;
 }
 
 .food-right-section{
@@ -913,4 +922,214 @@ html, body{
     margin-top: 50px;
     gap: 10px;
     align-items: center;
+}
+
+
+
+
+/* ! Focus Section */
+.focus-section{
+    margin-top: 20px;
+    padding-bottom: 100px;
+}
+
+.focus-cotnent{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.focus-box1{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.focus-box1::after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.562);
+    z-index: 1;
+    left: 0;
+    top: 0;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.focus-box1:hover img{
+    transform: scale(1.1);
+    transition: .5s;
+}
+
+.focus-box1:hover::after{
+    visibility: visible;
+    transition: .5s;
+    opacity: 1;
+}
+
+.focus-icon{
+    position: absolute;
+    color: #ffffffa8;
+    z-index: 2;
+    font-size: 30px;
+    height: 60px;
+    width: 60px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 100;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.focus-box1:hover .focus-icon{
+    visibility: visible;
+    transition: .5s;
+    opacity: 1;
+}
+
+
+
+/* ! upcoming event */
+.upcoming-event{
+    padding-bottom: 100px;
+}
+
+.upcoming-top-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upcoming-top-content-left h2{
+    margin-top: 15px;
+}
+
+.upcoming-box{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ubl-left h3{
+    font-family: var(--font-libre);
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--new-danger);
+}
+
+.ubl-left > span{
+    color: rgb(104, 102, 94);
+    font-size: 15px;
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.ubl-center{
+    height: 80px;
+    width: 200px;
+    border-radius: 300px;
+    overflow: hidden;
+}
+
+.ubl-center img{
+    min-width: 100%;
+    max-height: 100%;
+    border-radius: 300px;
+}
+
+.ubl-right-bottom{
+    margin-top: 10px;
+    display: flex;
+    gap: 30px;
+}
+
+.ubl-right h2{
+    color: var(--primary-color);
+}
+
+.ubl-right h2 > a{
+    color: inherit;
+    text-decoration: none;
+    position: relative;
+}
+
+.ubl-right h2 > a::after{
+    content: "";
+    width: 100%;
+    height: 1px;
+    background-color: var(--primary-color);
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    z-index: 2;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: .5s ease;
+}
+
+.ubl-right h2:hover > a::after{
+    left: 0;
+    transform: scaleX(1);
+    transform-origin: right;
+}
+
+.ubl-right-bottom span{
+    font-size: 15px;
+    font-weight: 500;
+    color: rgb(104, 102, 94);
+    font-family: var(--font-serif);
+}
+
+.ubl-right-bottom span i{
+    margin-right: 5px;
+}
+
+.upcoming-box1{
+    background-color: #f0e8d1;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upcoming-box1:hover .ubl-center img{
+    transform: scale(1.1);
+    transition: .5s;
+}
+
+.upcoming-box1-right span{
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--new-danger);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--new-danger);
+}
+
+.upcoming-box1-right span:hover{
+    background-color: var(--new-danger);
+    color: #fff;
+    transition: .5s;
+}
+
+.upcoming-box1-right span:hover i{
+    transform: translateX(5px);
+    transition: .5s;
+}
+
+.upcoming-box1-left{
+    display: flex;
+    align-items: center;
+    gap: 50px;
 }
