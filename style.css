@@ -230,6 +230,21 @@ html, body{
     right: -5px;
 }
 
+.check-input{
+    display: none;
+}
+
+.mobile-menu-bar{
+    color: #3498db;
+    font-size: 18px;
+    cursor: pointer;
+    display: none;
+}
+
+.mobile-menu-bar:active{
+    color: #8e44ad;
+}
+
 
 
 /* ? Hero Section */
@@ -266,7 +281,7 @@ html, body{
 }
 
 .hero-left-section h1{
-    font-size: clamp(2.5rem, 1.8056rem + 3.7037vw, 6.25rem);
+    font-size: 100px;
     font-family: var(--font-libre);
     font-weight: 700;
     color: rgb(252, 248, 236);
@@ -706,7 +721,9 @@ html, body{
 .long-btn-div{
     margin-top: 30px;
     width: 100%;
-    background-color: red;
+    text-align: center;
+    display: flex;
+    justify-content: center;
 }
 
 .long-primary-btn{

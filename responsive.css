@@ -1,0 +1,767 @@
+@media all and (max-width: 1755px){
+
+.header-container {
+ max-width: 1470px;
+}
+
+.hero-left-section {
+    max-width: 60%;
+}
+
+.hero-btn {
+    margin-top: 15px;
+}
+
+.hero-left-section h4 {
+    font-size: 25px;
+}
+
+.food-left-section {
+    max-width: 40%;
+}
+
+ .featured-box-top p {
+    font-size: 15px;
+}
+
+.long-primary-btn {
+    width: 95%;
+}
+
+.featured-box-top h3 {
+    font-size: 19px;
+}
+
+.featured-box-top p {
+    font-size: 14px;
+}
+
+.featured-bbb-left span {
+    font-size: 14px;
+}
+
+.featured-bbb-left span h5 {
+    font-size: 14px;
+}
+
+.featured-bbb-right span {
+    font-size: 14px;
+}
+
+.featured-bbb-right span h5 {
+    font-size: 14px;
+}
+
+.improve-left-section > img {
+    left: 0px;
+    max-width: 580px;
+}
+
+.improve-right-content h2 {
+    font-size: 30px;
+}
+
+.improve-right-content p {
+    font-size: 17px;
+}
+
+.improve-right-fund1-left img {
+    max-width: 90%;
+}
+
+.improve-cotnainer {
+    justify-content: space-between;
+}
+
+.improve-right-section {
+    max-width: 1290px;
+}
+
+.primary-btn-d{
+    padding: 15px 20px;
+}
+
+.primary-btn-y{
+    padding: 20px 20px;
+    font-size: 14px;
+}
+
+.review-top-section h2 {
+    font-size: 30px;
+}
+
+.review-bottom-content2 > p {
+    font-size: 24px;
+    line-height: 35px;
+}
+
+.upcoming-top-content-left h2 {
+    margin-top: 12px;
+    font-size: 30px;
+}
+
+.ubl-right h2 {
+    font-size: 20px;
+}
+
+.ubl-right-bottom span {
+    font-size: 13px;
+}
+
+.ubl-left h3 {
+    font-size: 30px;
+}
+
+.ubl-left > span {
+    font-size: 12px;
+}
+
+.ubl-center {
+    height: 70px;
+    width: 160px;
+}
+
+.organization-top-content h2 {
+    font-size: 30px;
+}
+
+.organization-rounder {
+    width: 65px;
+    height: 65px;
+}
+
+.organization-join-box1-bottom h3 {
+    margin-top: 22px;
+    font-size: 20px;
+}
+
+.organization-join-box1-bottom p {
+    font-size: 13px;
+    line-height: 16px;
+    margin-top: 2px;
+}
+
+.organization-join-bottom-p p {
+    font-size: 13px;
+}
+
+.support-box-left h1 {
+    font-size: 40px;
+}
+
+.support-box-left p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 10px;
+}
+
+.support-box-left {
+    max-width: 490px;
+    padding-right: 40px;
+}
+
+.support-box-left > a {
+    font-size: 14px;
+}
+
+.support-box-right h3 {
+    font-size: 25px;
+}
+
+.support-box-right .support-help-p {
+    font-size: 14px;
+}
+
+.support-doller-contain1 h2 {
+    font-size: 17px;
+}
+
+.support-doller-contain1 span {
+    font-size: 11px;
+}
+
+.flex-span span {
+    font-size: 14px;
+}
+
+.flex-span span > h5 {
+    font-size: 14px;
+}
+
+.long-primary-btn {
+    padding: 18px;
+    margin-left: 10px;
+}
+
+.blog-top-content h2 {
+    margin-top: 12px;
+    font-size: 35px;
+}
+
+.blog-box1-bottom-content h2 {
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 5px;
+}
+
+.blog-box1-bottom-content span {
+    font-size: 13px;
+}
+
+.blog-box1-bottom-content {
+    margin-top: 20px;
+}
+
+.footer-top {
+    grid-gap: 20px;
+    justify-content: center;
+}
+
+.footer-bottom-left p {
+    font-size: 13px;
+}
+
+.footer-bottom-rigt span a {
+    font-size: 13px;
+}
+
+.footer-top4 h2 {
+    font-size: 20px;
+}
+
+.footer-top4-bottom-content span a {
+    font-size: 14px;
+}
+
+.footer-top2 h3 {
+    font-size: 16px;
+    margin-bottom: -4px;
+}
+
+.footer-top2 ul li {
+    margin-bottom: 10px;
+}
+
+.footer-top2 ul li a {
+    font-size: 15px;
+}
+
+.footer-top1 p {
+    font-size: 15px;
+    line-height: 23px;
+}
+
+.footer-top1-social-icon i {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-top1-social-icon {
+    gap: 5px;
+}
+
+.food-right-top h2 {
+    font-size: 25px;
+    line-height: 40px;
+}
+
+.food-bottom-left p {
+    max-width: 275px;
+    padding: 10px 0;
+    font-size: 15px;
+    line-height: 24px;
+    margin-bottom: 18px;
+    padding-right: 19px;
+}
+
+.primary-btn-y {
+    padding: 16px 12px;
+    font-size: 13px;
+}
+
+.food-right-section {
+    padding: 0px 200px 100px 80px;
+}
+
+.food-bottom-right {
+    padding-left: 14px;
+    padding-top: 20px;
+    max-width: 168px;
+}
+
+.food-right-section {
+    max-width: 60%;
+    padding: 100px 200px 100px 100px;
+}
+
+.food-right-bottom {
+    justify-content: start;
+}
+
+.food-bottom-right {
+    width: 205px;
+}
+
+.featured-top {
+    max-width: 1150px;
+}
+
+.improve-right-content {
+    left: 650px;
+}
+
+}
+
+
+
+@media all and (max-width: 1200px){
+
+.header-center {
+    display: none;
+}
+
+.mobile-menu-bar{
+    display: block;
+}
+
+.header-right a {
+    font-size: 13px;
+    padding: 10px 15px;
+}
+
+.header-right span i {
+    font-size: 16px;
+}
+
+.header-right .shop span h6 {
+    width: 14px;
+    height: 14px;
+}
+
+.hero-left-section h1 {
+    font-size: 55px;
+}
+
+.primary-btn-y {
+    padding: 16px 30px;
+    font-size: 15px;
+}
+
+.hero-btn {
+    margin-top: 20px;
+}
+
+.hero-left-section h4 {
+    font-size: 20px;
+}
+
+.slider-section .slider-box1 {
+    padding: 15px 0;
+}
+
+.slider-section .slider-box1 img {
+    max-width: 40%;
+}
+
+.solutaion-top-cotnent h2 {
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.solutaion-box1 {
+    padding: 20px 20px;
+}
+
+.solutaion-box1 span i {
+    font-size: 30px;
+}
+
+.solutaion-child {
+    font-size: 17px;
+}
+
+.solutaion-box1 h3 {
+    margin-top: -40px;
+}
+
+.solutaion-box1 p {
+    font-size: 14px;
+    margin-top: 12px;
+    line-height: 19px;
+}
+
+.counter1 h1 {
+    font-size: 50px;
+}
+
+.counter1 p {
+    font-size: 15px;
+    margin-top: 0px;
+}
+
+.counter-section {
+    padding: 12px 0;
+}
+
+.featured-top-left p {
+    font-size: 15px;
+}
+
+.featured-top-left h2 {
+    margin-top: 8px;
+    font-size: 30px;
+}
+
+.featured-top-right i {
+    padding: 6px 30px;
+}
+
+.featured-section {
+    padding: 70px 0;
+}
+
+.featured-box-top {
+    padding: 10px;
+}
+
+.featured-box-top h3 {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.featured-box-top p {
+    font-size: 12px;
+    line-height: 18px;
+    margin-top: 12px;
+}
+
+.featured-box-bottom {
+    padding: 16px;
+}
+
+.featured-box-bottom-top p {
+    font-size: 14px;
+}
+
+.featured-box-bottom-top span {
+    font-size: 14px;
+}
+
+.long-primary-btn {
+    padding: 14px;
+    margin-left: 0;
+    font-size: 13px;
+}
+
+.long-btn-div {
+    margin-top: 18px;
+}
+
+.improve-left-section > img {
+    max-width: 450px;
+}
+
+.improve-right-content {
+    left: 580px;
+}
+
+.improve-right-content h2 {
+    font-size: 20px;
+}
+
+.improve-right-content h2 {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.improve-right-content p {
+    font-size: 16px;
+    margin-top: 15px;
+    line-height: 22px;
+}
+
+.improve-right-fund1 {
+    margin-top: 40px;
+    gap: 0px;
+}
+
+.improve-right-fund1-right h3 {
+    font-size: 18px;
+}
+
+.improve-right-fund1-left img {
+    max-width: 70%;
+}
+
+.improve-right-content p {
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.primary-btn-y {
+    padding: 15px 12px;
+    font-size: 13px;
+}
+
+.review-top-section p {
+    font-size: 15px;
+}
+
+.review-top-section h2 {
+    font-size: 22px;
+}
+
+.review-star {
+    margin-bottom: 4px;
+}
+
+.review-bottom-content2 {
+    max-width: 880px;
+}
+
+.review-bottom-section {
+    margin-top: 25px;
+}
+
+.review-bottom-content2 > p {
+    font-size: 18px;
+    line-height: 28px;
+    margin-top: 7px;
+}
+
+.review-bottom-content2 {
+    max-width: 815px;
+}
+
+.review-bottom-section {
+    margin-top: 30px;
+}
+
+.review-bottom-section {
+    padding: 0 40px;
+}
+
+.review-user {
+    margin-top: 35px;
+}
+
+.review-section {
+    padding: 60px 0;
+}
+
+.focus-cotnent {
+    grid-template-rows: 300px;
+}
+
+.upcoming-top-content {
+    padding: 0 50px;
+}
+
+.comon-p {
+    font-size: 15px;
+}
+
+.upcoming-top-content-left h2 {
+    margin-top: 6px;
+    font-size: 22px;
+}
+
+.ubl-right h2 {
+    font-size: 18px;
+}
+
+.ubl-left h3 {
+    font-size: 26px;
+    margin-bottom: -4;
+}
+
+.ubl-left > span {
+    font-size: 11px;
+}
+
+.ubl-center {
+    height: 65px;
+    width: 130px;
+}
+
+.ubl-right-bottom span {
+    font-size: 12px;
+}
+
+.ubl-right-bottom {
+    margin-top: 5px;
+}
+
+.upcoming-box1-right span {
+    width: 40px;
+    height: 40px;
+}
+
+.fa-solid {
+    font-size: 14px;
+}
+
+.upcoming-box1 {
+    padding: 28px 75px;
+}
+
+.upcoming-event {
+    padding-bottom: 65px;
+}
+
+.comon-y {
+    font-size: 16px;
+}
+
+.organization-top-content h2 {
+    font-size: 24px;
+    margin-top: 5px;
+}
+
+.organization-rounder {
+    width: 55px;
+    height: 55px;
+}
+
+.organization-rounder > h2 {
+    font-size: 18px;
+}
+
+.organization-join-box1-top {
+    gap: 35px;
+}
+
+.organization-join-box1-bottom h3 {
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+.organization-join-box1-bottom {
+    align-items: center;
+}
+
+.organization-join-box1-top {
+    margin-left: 65px;
+}
+
+.organization-join-bottom-p p {
+    font-size: 12px;
+    margin-top: -20px;
+}
+
+.support-box-right h3 {
+    font-size: 20px;
+}
+
+.support-box-right .support-help-p {
+    font-size: 11px;
+    line-height: 16px;
+}
+
+.support-doller-contain1 {
+    padding: 8px 26px;
+}
+
+.support-doller-contain1 h2 {
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.support-doller-contain1 span {
+    font-size: 8px;
+}
+
+.support-doller-contain-bottom {
+    padding: 12px 18px;
+}
+
+.support-box-left {
+    max-width: 360px;
+    padding-right: 32px;
+    padding-left: 0;
+}
+
+.support-box-left h1 {
+    font-size: 28px;
+}
+
+.support-box-left p {
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 6px;
+    margin-bottom: 35px;
+}
+
+.support-box-left > a {
+    font-size: 12px;
+}
+
+.blog-top-content h2 {
+    margin-top: 8px;
+    font-size: 25px;
+}
+
+.blog-box1-top-img {
+    max-height: 350px;
+}
+
+.blog-box1-bottom-content h2 {
+    font-size: 17px;
+    line-height: 24px;
+}
+
+.blog-box1-bottom-content span {
+    font-size: 12px;
+}
+
+.blog-section {
+    padding-bottom: 90px;
+}
+
+.footer-top {
+    grid-gap: 0px;
+}
+
+.footer-top1 p {
+    font-size: 14px;
+    line-height: 21px;
+    padding-right: 39px;
+}
+
+.footer-top1-social-icon {
+    margin-top: 20px;
+}
+
+.footer-top2 h3 {
+    font-size: 15px;
+}
+
+.footer-top2 ul li a {
+    font-size: 13px;
+}
+
+.footer-top4 h2 {
+    font-size: 18px;
+    line-height: 25px;
+}
+
+.footer-top4 {
+    max-width: 88%;
+    padding: 20px 24px;
+}
+
+.footer-top {
+    padding-left: 35px;
+}
+
+.featured-top {
+    padding: 0 55px;
+}
+
+
+}
+
+
+
+
+@media all and (max-width: 1100px){}
