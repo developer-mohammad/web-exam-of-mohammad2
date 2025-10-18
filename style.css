@@ -135,11 +135,14 @@ html, body{
 /* ? Header Area */
 #header-area{
     background-color: #fcf8ec;
-    padding: 18px 0;
     position: fixed;
     width: 100%;
     z-index: 999;
     box-shadow: 0 1px 5px #ddd;
+}
+
+.header-center ul li {
+    padding: 25px 0;
 }
 
 .header-container{
@@ -246,11 +249,54 @@ html, body{
 }
 
 
+.header-center ul .dropdown-menu{
+    position: relative;
+}
+
+.header-center ul .dropdown-menu ul{
+    position: absolute;
+    width: 220px;
+    background-color: #f0e8d1;
+    top: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px 0 25px 25px;
+    visibility: hidden;
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: top center;
+}
+
+.header-center ul .dropdown-menu:hover > ul{
+    visibility: visible;
+    opacity: 1;
+    transition: .5s;
+    transform: scaleY(1);
+}
+
+.header-center ul .dropdown-menu ul li{
+    padding: 0;
+}
+.header-center ul .dropdown-menu ul li a{
+    color: var(--primary-color);
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.header-center ul .dropdown-menu ul li a:hover{
+    color: var(--new-danger);
+    transition: .5s;
+    font-weight: 700;
+}
+
 
 /* ? Hero Section */
 .hero-section{
-    margin-top: 82px;
-    padding: 150px 0 70px 0;
+    margin-top: 65px;
+    padding: 170px 0 70px 0;
     background: url(https://html.aqlova.com/kindaid-prv/kindaid/assets/img/hero/hero-2/thumb-3.jpg);
     background-size: cover;
     background-position: center;

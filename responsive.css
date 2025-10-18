@@ -318,10 +318,14 @@
 
 
 
-@media all and (max-width: 1200px){
+@media all and (max-width: 1201px){
 
 .header-center {
     display: none;
+}
+
+#header-area {
+    padding: 15px 0;
 }
 
 .mobile-menu-bar{
